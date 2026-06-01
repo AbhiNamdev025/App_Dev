@@ -1,0 +1,123 @@
+import { StyleSheet } from "react-native";
+
+export const createStyles = (colors) =>
+  StyleSheet.create({
+    container: {
+      flex: 1,
+      backgroundColor: colors.background,
+    },
+    imageContainer: {
+      height: 350,
+      width: "100%",
+      position: "relative",
+    },
+    image: {
+      flex: 1,
+    },
+    backButton: {
+      position: "absolute",
+      top: 50,
+      left: 20,
+      width: 40,
+      height: 40,
+      borderRadius: 20,
+      backgroundColor: "rgba(0,0,0,0.5)",
+      justifyContent: "center",
+      alignItems: "center",
+    },
+    wishlistButton: {
+      position: "absolute",
+      top: 50,
+      right: 20,
+      width: 40,
+      height: 40,
+      borderRadius: 20,
+      backgroundColor: "rgba(0,0,0,0.5)",
+      justifyContent: "center",
+      alignItems: "center",
+    },
+    content: {
+      flex: 1,
+      padding: 24,
+      marginTop: -40,
+      borderTopLeftRadius: 32,
+      borderTopRightRadius: 32,
+      backgroundColor: colors.background,
+    },
+    header: {
+      flexDirection: "row",
+      justifyContent: "space-between",
+      alignItems: "flex-start",
+      marginBottom: 20,
+    },
+    name: {
+      flex: 1,
+      fontSize: 28,
+      color: colors.text,
+      marginRight: 10,
+      fontFamily: "PoppinsBold",
+    },
+    ratingBadge: {
+      flexDirection: "row",
+      alignItems: "center",
+      backgroundColor: "#FFD700",
+      paddingHorizontal: 8,
+      paddingVertical: 4,
+      borderRadius: 12,
+    },
+    ratingText: {
+      marginLeft: 4,
+      color: "#000",
+      fontFamily: "PoppinsSemiBold",
+    },
+    metaRow: {
+      flexDirection: "row",
+      marginBottom: 24,
+      gap: 16,
+    },
+    metaItem: {
+      flexDirection: "row",
+      alignItems: "center",
+    },
+    metaText: {
+      color: colors.icon,
+      marginLeft: 6,
+      fontSize: 14,
+      fontFamily: "PoppinsRegular",
+    },
+    sectionTitle: {
+      fontSize: 18,
+      color: colors.text,
+      marginBottom: 12,
+      fontFamily: "PoppinsBold",
+    },
+    description: {
+      color: colors.icon,
+      fontSize: 16,
+      lineHeight: 24,
+      fontFamily: "PoppinsRegular",
+    },
+    footer: {
+      position: "absolute",
+      bottom: 0,
+      left: 0,
+      right: 0,
+      backgroundColor: colors.card,
+      padding: 24,
+      borderTopLeftRadius: 24,
+      borderTopRightRadius: 24,
+      flexDirection: "row",
+      justifyContent: "space-between",
+      alignItems: "center",
+    },
+    priceLabel: {
+      color: colors.icon,
+      fontSize: 14,
+      fontFamily: "PoppinsRegular",
+    },
+    price: {
+      color: colors.primary,
+      fontSize: 28,
+      fontFamily: "PoppinsBold",
+    },
+  });
